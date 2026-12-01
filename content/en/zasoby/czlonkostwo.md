@@ -26,11 +26,11 @@ Contributors gain access to our physical space and its equipment, where they can
 ### Bank transfer
 
 **Fundacja CODE:ME**<br>
-{{% copy text="39114020040000330276488799" label="Bank account number" %}}
+{{< copy text="39114020040000330276488799" label="Bank account number" >}}
 
 **Transfer title**
 
-{{% copy text="na cele statutowe - hs3 - {HS3 ID}" label="Copy with your HS3 ID" %}}
+{{< copy text="na cele statutowe - hs3 - {HS3 ID}" label="Copy with your HS3 ID" >}}
 
 Replace `{HS3 ID}` with your member HS3 ID.
 
