@@ -34,8 +34,7 @@ Zastąp `{HS3 ID}` swoim numerem HS3 ID.
 
 ### BLIK
 
-Wyślij darowiznę na numer:
-- **575 666 870**
+**Wyślij darowiznę na numer:** 575 666 870
 
 ### Patronite
 

@@ -35,8 +35,7 @@ Replace `{HS3 ID}` with your member HS3 ID.
 
 ### BLIK
 
-Donate to:
-- **575 666 870**
+**Donate to:** 575 666 870
 
 ### Patronite
 
