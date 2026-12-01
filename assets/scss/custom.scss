@@ -2,6 +2,17 @@ iframe {
   border: none;
 }
 
+.hero-cta-title {
+  color: #fff;
+}
+
+.hero-cta-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
 .copy-field {
   display: flex;
   align-items: center;

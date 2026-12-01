@@ -27,13 +27,13 @@
             {{ if .cta }}
             <div class="hero-cta mt-3">
               {{ with .ctaTitle }}
-              <h4 class="mb-3">{{ . }}</h4>
+              <h4 class="hero-cta-title mb-3">{{ . }}</h4>
               {{ end }}
-              {{ range .cta }}
-              <div class="mb-2">
+              <div class="hero-cta-buttons">
+                {{ range .cta }}
                 <a href="{{ .url | absURL }}" class="btn btn-{{ .style }} btn-sm">{{ .label }}</a>
+                {{ end }}
               </div>
-              {{ end }}
             </div>
             {{ end }}
           </div>
