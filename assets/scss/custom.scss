@@ -9,7 +9,7 @@ iframe {
   gap: 1rem;
   margin: 0.75rem 0;
   padding: 0.75rem;
-  border: 1px solid hsl(0 0% 80%);
+  border: 1px solid #ccc;
   border-radius: 0.25rem;
 }
 
@@ -34,10 +34,10 @@ iframe {
 
 .copy-button {
   flex: none;
-  border: 1px solid hsl(0 0% 75%);
+  border: 1px solid #bfbfbf;
   border-radius: 0.25rem;
-  background: hsl(0 0% 96%);
-  color: hsl(0 0% 20%);
+  background: #f5f5f5;
+  color: #333;
   padding: 0.45rem 0.65rem;
   cursor: pointer;
   white-space: nowrap;
@@ -48,8 +48,8 @@ iframe {
 }
 
 .copy-button.copied {
-  background: hsl(120 30% 90%);
-  border-color: hsl(120 30% 45%);
+  background: #dceddc;
+  border-color: #508e50;
 }
 
 @media (max-width: 576px) {
