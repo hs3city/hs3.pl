@@ -3,11 +3,12 @@ title : "<h1> Hackerspace Trójmiasto</h1>"
 subtitle: >
         Przyjazna przestrzeń technologiczna.
 herosVideoDesc: "<span> <strong>Hackerspace Trójmiasto w </strong> 370 sekund</span>"
+ctaTitle: "Wesprzyj Hackerspace Trójmiasto:"
 cta:
-  - label: "Przekaż darowiznę na wsparcie Hackerspace Trójmiasto"
+  - label: "przekaż darowiznę"
     url: "/wsparcie"
     style: "success"
-  - label: "Przekaż 1,5% na wsparcie Hackerspace Trójmiasto"
+  - label: "Przekaż 1,5%"
     url: "/15"
     style: "success"
 ---
