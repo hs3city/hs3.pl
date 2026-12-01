@@ -3,4 +3,12 @@ title : "<h1> Hackerspace Trójmiasto (Tricity)</h1>"
 subtitle: >
   Your friendly technology space.
 herosVideoDesc: "<span> <strong>Hackerspace Trójmiasto in </strong> 370 seconds</span>"
+ctaTitle: "Support Hackerspace Trójmiasto:"
+cta:
+  - label: "make a donation"
+    url: "/wsparcie"
+    style: "success"
+  - label: "donate 1.5%"
+    url: "/15"
+    style: "success"
 ---

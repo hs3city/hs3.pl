@@ -25,16 +25,17 @@ Contributors gain access to our physical space and its equipment, where they can
 
 ### Bank transfer
 
-**Fundacja CODE:ME**<br>
-MBANK 39 1140 2004 0000 3302 7648 8799
-Transfer title: darowizna na cele statutowe - hs3
+**Fundacja CODE:ME** MBANK 39 1140 2004 0000 3302 7648 8799
+
+**Transfer title:** na cele statutowe - hs3 - `{HS3 ID}`
+
+Replace `{HS3 ID}` with your member HS3 ID.
 
 {{% link ref="/zasoby/relacja-codeme-to-hs3" %}}Learn more about the relationship between Hackerspace Trójmiasto and CODE: ME{{% /link %}}
 
 ### BLIK
 
-Donate to:
-- **575 666 870**
+**Donate to:** 575 666 870
 
 ### Patronite
 
