@@ -25,9 +25,12 @@ Contributors gain access to our physical space and its equipment, where they can
 
 ### Bank transfer
 
-**Fundacja CODE:ME**<br>
-MBANK 39 1140 2004 0000 3302 7648 8799<br>
-Transfer title:<br>
+**Fundacja CODE:ME**
+
+MBANK 39 1140 2004 0000 3302 7648 8799
+
+**Transfer title:**
+
 na cele statutowe - hs3 - `{HS3 ID}`
 
 Replace `{HS3 ID}` with your member HS3 ID.
