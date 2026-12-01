@@ -27,7 +27,9 @@
             {{ if .cta }}
             <div class="hero-cta mt-3">
               {{ range .cta }}
-              <a href="{{ .url | absURL }}" class="btn btn-{{ .style }} btn-sm">{{ .label }}</a>
+              <div class="mb-2">
+                <a href="{{ .url | absURL }}" class="btn btn-{{ .style }} btn-sm">{{ .label }}</a>
+              </div>
               {{ end }}
             </div>
             {{ end }}

@@ -2,6 +2,66 @@ iframe {
   border: none;
 }
 
+.copy-field {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin: 0.75rem 0;
+  padding: 0.75rem;
+  border: 1px solid hsl(0 0% 80%);
+  border-radius: 0.25rem;
+}
+
+.copy-field-content {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.copy-field-label {
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.copy-value {
+  overflow-wrap: anywhere;
+  color: inherit;
+  background: transparent;
+  font-size: 1rem;
+}
+
+.copy-button {
+  flex: none;
+  border: 1px solid hsl(0 0% 75%);
+  border-radius: 0.25rem;
+  background: hsl(0 0% 96%);
+  color: hsl(0 0% 20%);
+  padding: 0.45rem 0.65rem;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.copy-button i {
+  margin-right: 0.25rem;
+}
+
+.copy-button.copied {
+  background: hsl(120 30% 90%);
+  border-color: hsl(120 30% 45%);
+}
+
+@media (max-width: 576px) {
+  .copy-field {
+    align-items: flex-start;
+  }
+
+  .copy-button span {
+    display: none;
+  }
+}
+
 .main-nav .navbar-nav .nav-item .nav-link {
   &::first-letter {
     // capitalize on whole string makes "about us" to "About Us". We want "About us"

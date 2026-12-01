@@ -25,8 +25,11 @@ Składkowicze zyskują dostęp do naszej fizycznej przestrzeni i obecnego tam sp
 ### Przelew
 
 **Fundacja CODE:ME**  
-MBANK 39 1140 2004 0000 3302 7648 8799  
-Tytuł przelewu: *darowizna na cele statutowe - hs3*
+{{% copy text="39114020040000330276488799" label="Numer konta" buttonLabel="Kopiuj" %}}
+
+**Tytuł przelewu**
+
+{{% copy text="na cele statutowe - hs3 - {HS3 ID}" label="Zastąp {HS3 ID} swoim numerem HS3 ID" buttonLabel="Kopiuj" %}}
 
 {{% link ref="/zasoby/relacja-codeme-to-hs3" %}}Więcej o relacji między Hackerspace Trójmiasto a CODE:ME{{% /link %}}
 

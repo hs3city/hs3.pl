@@ -26,8 +26,13 @@ Contributors gain access to our physical space and its equipment, where they can
 ### Bank transfer
 
 **Fundacja CODE:ME**<br>
-MBANK 39 1140 2004 0000 3302 7648 8799
-Transfer title: darowizna na cele statutowe - hs3
+{{% copy text="39114020040000330276488799" label="Bank account number" %}}
+
+**Transfer title**
+
+{{% copy text="na cele statutowe - hs3 - {HS3 ID}" label="Copy with your HS3 ID" %}}
+
+Replace `{HS3 ID}` with your member HS3 ID.
 
 {{% link ref="/zasoby/relacja-codeme-to-hs3" %}}Learn more about the relationship between Hackerspace Trójmiasto and CODE: ME{{% /link %}}
 

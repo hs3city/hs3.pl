@@ -1,0 +1,10 @@
+<div class="copy-field">
+  <div class="copy-field-content">
+    {{- with .Get "label" }}<span class="copy-field-label">{{ . }}</span>{{ end }}
+    <code class="copy-value">{{ .Get "text" }}</code>
+  </div>
+  <button type="button" class="copy-button" aria-label="{{ .Get "buttonLabel" | default "Copy" }}">
+    <i class="ti-clipboard" aria-hidden="true"></i>
+    <span>{{ .Get "buttonLabel" | default "Copy" }}</span>
+  </button>
+</div>

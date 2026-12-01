@@ -1,5 +1,29 @@
 $(document).ready(function () {
   'use strict';
+  $('.copy-button').on('click', function () {
+    const $button = $(this);
+    const text = $button.siblings('.copy-field-content').find('.copy-value').text();
+    const originalLabel = $button.find('span').text();
+
+    navigator.clipboard.writeText(text).then(
+      function () {
+        $button.addClass('copied');
+        $button.find('span').text('Copied');
+        $button.attr('aria-label', 'Copied');
+        window.setTimeout(function () {
+          $button.removeClass('copied');
+          $button.find('span').text(originalLabel);
+          $button.attr('aria-label', originalLabel);
+        }, 2000);
+      },
+      function () {
+        $button.find('span').text('Copy failed');
+        window.setTimeout(function () {
+          $button.find('span').text(originalLabel);
+        }, 2000);
+      }
+    );
+  });
   //Copyright Date
   // var newYear = document.getElementById("newYear");
   // newYear.innerHTML = new Date().getFullYear();
