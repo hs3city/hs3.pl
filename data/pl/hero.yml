@@ -8,7 +8,7 @@ cta:
   - label: "przekaż darowiznę"
     url: "/wsparcie"
     style: "success"
-  - label: "Przekaż 1,5%"
+  - label: "przekaż 1,5%"
     url: "/15"
     style: "success"
 ---

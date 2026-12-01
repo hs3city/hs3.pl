@@ -5,10 +5,10 @@ subtitle: >
 herosVideoDesc: "<span> <strong>Hackerspace Trójmiasto in </strong> 370 seconds</span>"
 ctaTitle: "Support Hackerspace Trójmiasto:"
 cta:
-  - label: "Donate"
+  - label: "make a donation"
     url: "/wsparcie"
     style: "success"
-  - label: "Donate 1.5%"
+  - label: "donate 1.5%"
     url: "/15"
     style: "success"
 ---
