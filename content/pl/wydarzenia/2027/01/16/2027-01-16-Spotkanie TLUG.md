@@ -8,7 +8,7 @@ outputs:
 discord_event:
   id: 1576620925640642690
   link: https://hs3.pl/join
-  interested: 1
+  interested: 2
   organizer: mor08945
   location: Hackerspace Trójmiasto
 eventInfo:
