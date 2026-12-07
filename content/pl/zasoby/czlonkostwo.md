@@ -26,7 +26,7 @@ Składkowicze zyskują dostęp do naszej fizycznej przestrzeni i obecnego tam sp
 
 **Fundacja CODE:ME**<br>
 MBANK 39 1140 2004 0000 3302 7648 8799  
-**Tytuł przelewu:** na cele statutowe - hs3 - `{HS3 ID}`
+**Tytuł przelewu:** darowizna na cele statutowe - hs3 - `{HS3 ID}`
 
 Zastąp `{HS3 ID}` swoim numerem HS3 ID.
 
