@@ -8,7 +8,7 @@ outputs:
 discord_event:
   id: 1577647429086482563
   link: https://hs3.pl/join
-  interested: 6
+  interested: 5
   organizer: jdee_e
   location: Hackerspace Trójmiasto, Aleja Wojska Polskiego 41, Gdańsk
 eventInfo:
