@@ -37,7 +37,7 @@
             <h3><a href="{{ .Permalink }}">{{ .Title}}</a></h3>
             <div class="blog-summary">{{truncate 100 .Summary}}</div>
             <a class="more" href="{{ .Permalink }}">Read more <span>⟶</span></a>
-            {{ if (ne .Language.Lang $.Page.Language.Lang) }} 
+            {{ if (ne .Language.Lang $.Page.Language.Lang) }}
             <p>
               (only in {{ .Language.Label }}; or
               <a href="http://translate.google.com/translate?{{(slice "js" "n" "sl" .Language.Lang "tl" site.Language.Lang "u" (.Permalink | absURL)) | querify | safeURL}}">
