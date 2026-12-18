@@ -47,7 +47,8 @@
 
 
   {{ "<!-- Non Critical CSS -->" | safeHTML }}
-  {{$style := resources.Get "scss/non-critical.scss" | css.Sass | minify }}
+  {{ $sassOptions := dict "includePaths" (slice "assets/scss") }}
+  {{$style := resources.Get "scss/non-critical.scss" | css.Sass $sassOptions | minify }}
   <link href="{{ $style.Permalink }}" rel="stylesheet" />
 
   {{ "<!-- OpenStreetMap -->" | safeHTML }}

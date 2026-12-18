@@ -1,5 +1,4 @@
 baseURL = "https://hs3.pl/"
-languageCode = 'pl-pl'
 paginate = 9
 title = 'Hackerspace Trójmiasto'
 DefaultContentLanguage = "pl"
@@ -7,7 +6,8 @@ timeZone = "Europe/Warsaw"       # Note: make sure this is the same as in netlif
 
 [languages]
 [languages.pl]
-languageName = "🇵🇱"
+label = "🇵🇱"
+locale = "pl-PL"
 contentDir = 'content/pl'
 
 [languages.pl.params]
@@ -36,7 +36,8 @@ icsLinkExplain = 'Pobierz ten plik i zaimportuj go do aplikacji kalendarza lub s
 [languages.en]
 title = "Hackerspace Trójmiasto (Three-city)"
 contentDir = 'content/en'
-languageName = "🇬🇧"
+label = "🇬🇧"
+locale = "en-GB"
 
 [languages.en.params]
 aboutPageURL = "blog"

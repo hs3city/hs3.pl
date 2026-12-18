@@ -15,6 +15,8 @@
     }
     img {
       width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
       border-radius: 5px 5px 0 0;
       transition: all 0.3s ease-in-out;
 
@@ -29,6 +31,18 @@
     border-right: 1px solid #ececec;
     border-bottom: 1px solid #ececec;
     border-radius: 0px 5px 5px 5px;
+
+    .blog-summary {
+      h1,
+      h2,
+      h3,
+      h4,
+      h5,
+      h6 {
+        font-size: 16px;
+        line-height: 26px;
+      }
+    }
 
     h3 {
       @include mobile-xs {
