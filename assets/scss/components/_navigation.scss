@@ -131,7 +131,7 @@
       color: $text-color-dark !important;
 
       &::before {
-        background: darken($color: $white, $amount: 10) !important;
+        background: #e6e6e6 !important;
       }
     }
 

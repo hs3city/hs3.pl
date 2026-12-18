@@ -13,7 +13,7 @@ Later, the submodue dependency was removed, as coHub theme is no longer in activ
 
 - Install Hugo extended edition: https://gohugo.io/installation/ and Node.js 22: https://nodejs.org/
 - (Fork &) clone repo
-- Run `npm install` to install Dart Sass.
+- Run `npm install`, then `npm run build:css` to generate CSS from the Sass sources.
 - `hugo serve`
 - Go to http://localhost:1313/
 
@@ -22,14 +22,14 @@ Also read the [I18n notes](docs/i18n.md) and the [calendar/event notes](docs/cal
 ## Repository structure
 
 - `.github/` - GitHub Actions workflows.
-- `assets/` - Source JavaScript and Sass that Hugo processes.
+- `assets/` - Source JavaScript and Sass; `npm run build:css` compiles Sass before Hugo builds the site.
 - `automation/` - Python tools for maintaining site data; see each tool's README.
 - `content/` - Website pages and posts, organized by language and section.
 - `data/` - Structured data used by page templates.
 - `docs/` - Detailed technical notes and documentation.
 - `i18n/` - Translations for text used in templates.
 - `layouts/` - Hugo page templates, partials, and shortcodes.
-- `static/` - Website's static files, including images, vendor libraries, and CMS files.
+- `static/` - Website's static files, including generated CSS, images, vendor libraries, and CMS files.
 
 ## To contribute
 

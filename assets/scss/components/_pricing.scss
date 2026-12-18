@@ -65,7 +65,7 @@
     &:hover {
       transform: scale(1.05);
       a {
-        background-color: darken($color: $primary-color, $amount: 10);
+        background-color: #0061c2;
         transform: translateY(0);
       }
       span.price {

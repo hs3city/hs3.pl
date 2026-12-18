@@ -3,7 +3,10 @@
   "engines": {
     "node": ">=20.19.0"
   },
+  "scripts": {
+    "build:css": "sass --no-source-map --style=compressed --quiet --load-path=assets/scss assets/scss/critical.scss:static/critical.min.css assets/scss/custom.scss:static/custom.min.css assets/scss/non-critical.scss:static/non-critical.min.css"
+  },
   "devDependencies": {
-    "sass-embedded": "2.1.0"
+    "sass": "2.1.0"
   }
 }

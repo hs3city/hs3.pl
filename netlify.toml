@@ -1,6 +1,6 @@
 [build]
 publish = "public"
-command = 'export PATH="$PWD/node_modules/.bin:$PATH"; hugo version; attempts=0; until hugo --minify; do attempts=$((attempts + 1)); if [ "$attempts" -ge 10 ]; then exit 1; fi; printf "\n\n------------\nRETRYING (%s/10)\n--------\n\n" "$attempts"; done; cp _redirects public/'
+command = 'npm run build:css || exit 1; export PATH="$PWD/node_modules/.bin:$PATH"; hugo version; attempts=0; until hugo --minify; do attempts=$((attempts + 1)); if [ "$attempts" -ge 10 ]; then exit 1; fi; printf "\n\n------------\nRETRYING (%s/10)\n--------\n\n" "$attempts"; done; cp _redirects public/'
 
 [build.environment]
 HUGO_VERSION = "0.172.3"
@@ -8,7 +8,7 @@ NODE_VERSION = "22"
 TZ = "Europe/Warsaw"
 
 [context.deploy-preview]
-command = 'export PATH="$PWD/node_modules/.bin:$PATH"; hugo version; attempts=0; until hugo --minify -b "$DEPLOY_PRIME_URL"; do attempts=$((attempts + 1)); if [ "$attempts" -ge 10 ]; then exit 1; fi; printf "\n\n------------\nRETRYING (%s/10)\n--------\n\n" "$attempts"; done; cp _redirects public/'
+command = 'npm run build:css || exit 1; export PATH="$PWD/node_modules/.bin:$PATH"; hugo version; attempts=0; until hugo --minify -b "$DEPLOY_PRIME_URL"; do attempts=$((attempts + 1)); if [ "$attempts" -ge 10 ]; then exit 1; fi; printf "\n\n------------\nRETRYING (%s/10)\n--------\n\n" "$attempts"; done; cp _redirects public/'
 
 [functions]
 node_bundler = "esbuild"

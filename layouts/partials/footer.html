@@ -47,9 +47,7 @@
 
 
   {{ "<!-- Non Critical CSS -->" | safeHTML }}
-  {{ $sassOptions := dict "includePaths" (slice "assets/scss") }}
-  {{$style := resources.Get "scss/non-critical.scss" | css.Sass $sassOptions | minify }}
-  <link href="{{ $style.Permalink }}" rel="stylesheet" />
+  <link href="{{ "non-critical.min.css" | absURL }}" rel="stylesheet" />
 
   {{ "<!-- OpenStreetMap -->" | safeHTML }}
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
