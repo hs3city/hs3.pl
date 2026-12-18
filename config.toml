@@ -114,10 +114,6 @@ icon = "ti-facebook"
 url = "https://www.facebook.com/hackerspacetrojmiasto"
 weight = 1
 [[params.social]]
-icon = "ti-twitter-alt"
-url = "https://twitter.com/hs3city"
-weight = 2
-[[params.social]]
 icon = "ti-linkedin"
 url = "https://www.linkedin.com/company/hackerspace-tr%C3%B3jmiasto/"
 weight = 2
@@ -139,7 +135,7 @@ url = "https://github.com/hs3city"
 weight = 6
 [[params.social]]
 icon = "ti-wallet"
-url = "https://patronite.pl/hs3/description"
+url = "https://hs3.pl/wsparcie"
 weight = 7
 [[params.social]]
 icon = "ti-comments"
