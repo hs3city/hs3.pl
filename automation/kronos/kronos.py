@@ -13,6 +13,7 @@ from dotenv import load_dotenv
 relative_event_dir = "../../content/pl/wydarzenia"
 cwd = Path.cwd()
 event_dir = (cwd / relative_event_dir).resolve()
+cal = "https://cloud.hs3.pl/remote.php/dav/public-calendars/DWXsCQ5KJC562WbH?export"
 
 load_dotenv(verbose=True)
 discord_token = os.getenv("DISCORD_TOKEN")
