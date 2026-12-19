@@ -18,7 +18,7 @@ Note that the same `ref` should be used in all languages (since the filenames sh
 {{- with (site.GetPage $ref) -}}
     {{- $pages.Set "ownlang" . -}}
 {{- else -}}
-    {{- range $.Page.Sites -}}
+    {{- range hugo.Sites -}}
         {{- with (.GetPage $ref) -}}
             {{- $pages.Add "otherlang" (slice .) -}}
         {{- end -}}
@@ -30,8 +30,9 @@ Note that the same `ref` should be used in all languages (since the filenames sh
     {{- with $pages.Get "otherlang" -}}
         {{/* for now only show first other language */}}
         {{- with (index . 0) -}}
-        [{{$linktext}} (in {{.Language.LanguageName}}]({{.Permalink}});
-        [![Google translate](/images/google-translate.png)](http://translate.google.com/translate?{{(slice "js" "n" "sl" .Language.Lang "tl" site.Language.Lang "u" .Permalink) | querify }}))
+        {{- $translateURL := printf "https://translate.google.com/translate?%s" ((slice "js" "n" "sl" .Language.Lang "tl" site.Language.Lang "u" .Permalink) | querify) -}}
+        [{{$linktext}} (in {{.Language.Label}}]({{.Permalink}});
+        [![Google translate](/images/google-translate.png)]({{$translateURL | safeHTML}}))
         {{- end -}}
     {{- else -}}
         {{ errorf "Broken link on %q: %q" $.Page.File.Path $ref}}
