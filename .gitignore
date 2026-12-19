@@ -1,5 +1,6 @@
 /public/
 /resources/_gen/
+/themes/coHub/resources/_gen/
 
 hugo.exe
 hugo.linux
