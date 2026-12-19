@@ -14,7 +14,7 @@ discord_event:
 eventInfo:
   dates:
     extra:
-      2026-12-25 18:00-19:59: null
+      2027-01-08 18:00-20:00: null
 featureImage: https://cdn.discordapp.com/guild-events/1438922233862164550/20ed524131541abe1918760bc4a60f90.png?size=1024
 
 ---
