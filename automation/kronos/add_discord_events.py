@@ -9,7 +9,8 @@ local_timezone = timezone("Europe/Warsaw")
 # Events listed here will be skipped from being added to the website
 # Useful for skipping events in series
 SKIPPED_EVENTS = [
-    ("Dzień otwarty cotygodniowe", "2026-10-23"),
+    ("TRUG", "2026-10-24"),
+    ("Dzień otwarty cotygodniowe", "2026-12-24"),
     ("Zobaczyć więcej - kino i psychoedukacja", "2026-10-05"),
     ("Testowanie na produkcji", "2026-09-20"),
     ("Dzień otwarty cotygodniowe", "2026-08-28"),
