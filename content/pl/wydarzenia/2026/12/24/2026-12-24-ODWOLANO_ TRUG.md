@@ -1,5 +1,5 @@
 ---
-title: TRUG
+title: ODWOŁANO! TRUG
 tags:
   - hs3
 outputs:
