@@ -388,14 +388,14 @@ h6 {
   color: #4d4d4d;
 }
 
-#content a:not(.btn):not(.more) {
+#content a:not(.btn):not(.more):not(.page-link) {
   color: #005bb5;
   text-decoration-thickness: 0.08em;
   text-underline-offset: 0.12em;
 }
 
-#content a:not(.btn):hover,
-#content a:not(.btn):focus {
+#content a:not(.btn):not(.page-link):hover,
+#content a:not(.btn):not(.page-link):focus {
   color: #003e7e;
 }
 

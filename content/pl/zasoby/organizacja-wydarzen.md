@@ -8,12 +8,12 @@ category: wydarzenia
 Lista kontrolna pomocna przy organizacji wydarzenia w Hackerspace Trójmiasto. 
 
 ## 📖 Zawartość 
-**[Podstawy](#-podstawy)**<br>
-**[Streaming i nagrywanie](#-streaming-i-nagrywanie)**<br>
-**[Materiały marketingowe](#-materiały-marketingowe)**<br>
-**[Promocja](#-promocja-wydarzenia)**<br>
-**[Dobre praktyki](#-dobre-praktyki)**<br>
-**[Linki](#-linki)**<br>
+**[Podstawy](#-podstawy)**\
+**[Streaming i nagrywanie](#-streaming-i-nagrywanie)**\
+**[Materiały marketingowe](#-materiały-marketingowe)**\
+**[Promocja](#-promocja-wydarzenia)**\
+**[Dobre praktyki](#-dobre-praktyki)**\
+**[Linki](#-linki)**
 
 ## 📋 Podstawy
 

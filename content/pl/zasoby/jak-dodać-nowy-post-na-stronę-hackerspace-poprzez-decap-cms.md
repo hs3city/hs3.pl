@@ -19,7 +19,7 @@ Jednak istnieje również opcja wykorzystania [GUI](https://pl.wikipedia.org/wik
 1. **(Wymaganie wstępne)** Stwórz konto na <https://github.com/> Będzie Ci potrzebne do autoryzacji. Jednak nie martw się! By edytować posty tą metodą, nie musisz mieć wiedzy o kodzie źródłowym strony Hackerspace.
 2. Wejdź do panelu administracyjnego strony hs3: <https://hs3.pl/admin/>
 3. Zaloguj się poprzez swoje konto GitHub. Jeżeli wszystko poszło dobrze, zobaczysz panel z czterema 'Collections' do wyboru. Odpowiadają one zakładce projekty i zasoby na stronie Hackerspace w wersji polskiej i angielskiej.
-4. Jeżeli chcesz dodać nowy post w danej kolekcji wybierz przycisk 'New <nazwa kolekcji>'
+4. Jeżeli chcesz dodać nowy post w danej kolekcji wybierz przycisk `New <nazwa kolekcji>`
 5. Możesz tu również edytować istniejące posty, wybierając je z listy.
 6. Wprowadź zmiany w tytule i opisie postu. Opcjonalnie, dodaj zdjęcie - okładkę. Na koniec dodaj pasujące tagi i kategorię. 
 7. Zapisz post - pojawi się on jako nowy 'Draft'. Zobaczysz aktualny status posta w panelu u góry ⬆. Możesz go też sprawdzić w zakładce [Workflow](https://hs3.pl/admin/#/workflow)[](https://hs3.pl/admin/). Na razie post widoczny jest tylko dla Ciebie.

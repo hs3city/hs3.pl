@@ -1,9 +1,9 @@
-{{ $data_nolang := .Site.Data }}
-{{ $data_lang := index .Site.Data .Site.Language.Lang }}
+{{ $data_nolang := hugo.Data }}
+{{ $data_lang := index hugo.Data .Site.Language.Lang }}
 {{ $data := merge $data_nolang $data_lang }}
 {{with index $data.blogSection}}
 {{if .enable}}
-{{ $allPages := where (where $.Site.AllPages "Type" "==" "blog") "Kind" "page" }}
+{{ $allPages := where (where (partial "getAllPages.html" .) "Type" "==" "blog") "Kind" "page" }}
 {{ $pagesToShow := partial "getPreferredLanguagePages.html" (dict
   "pages" $allPages
   "preferredLanguage" .Lang
@@ -27,11 +27,11 @@
           <img src="{{ .Params.featureImage | absURL }}" alt="blog-images">
           <div class="blog-content">
             <h3><a href="{{ .Permalink }}">{{.Title}}</a></h3>
-            <p>{{ truncate 75 .Summary }}</p>
+            <div class="blog-summary">{{ truncate 75 .Summary }}</div>
             <a class="more" href="{{ .Permalink }}">Read more <span>⟶</span></a>
             {{ if (ne .Language.Lang $.Page.Language.Lang) }} 
             <p>
-              (only in {{ .Language.LanguageName }}; or
+              (only in {{ .Language.Label }}; or
               <a href="http://translate.google.com/translate?{{(slice "js" "n" "sl" .Language.Lang "tl" site.Language.Lang "u" (.Permalink | absURL)) | querify | safeURL}}">
               <img alt="Google translate" src="/images/google-translate.png">
               </a>)

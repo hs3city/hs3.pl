@@ -1,5 +1,5 @@
-{{ $data_nolang := .Site.Data }}
-{{ $data_lang := index .Site.Data .Site.Language.Lang }}
+{{ $data_nolang := hugo.Data }}
+{{ $data_lang := index hugo.Data .Site.Language.Lang }}
 {{ $data := merge $data_nolang $data_lang }}
 {{with index $data.news}}
 {{if .enable}}

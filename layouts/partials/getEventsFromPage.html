@@ -74,6 +74,7 @@
 {{ $DAYS_IN_WEEK := 7 }}
 
 {{ $s := newScratch }}
+{{ $s.Set "events" dict }}
 
 {{ $shared_base_dict := dict "page" $page "organizer" $eventInfo.organizer}}
 {{ range $eventInfoDates.periodics }}

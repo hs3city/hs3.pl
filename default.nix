@@ -11,9 +11,4 @@ mkShell {
   buildInputs = [
     hugo
   ];
-  shellHook = ''
-    git submodule init
-    git submodule update
-    hugo mod get
-  '';
 }
