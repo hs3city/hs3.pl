@@ -6,6 +6,6 @@ category: dokumentacja
 ---
 
 ⚠ Poniżej można znaleźć aktualny stan konta. Nie jest to jednak pełny obraz finansów Hackerspace Trójmiasto, ponieważ nie zarabiamy wystarczająco dużo by pokryć z naszego konta koszty wynajmu przestrzeni. Pomaga nam w tym aktualnie fundacja CODE:ME.
-- **Zadłużenie** Hackerspace Trójmiasto dla fundacji CODE:ME na dzień `2026.11.01` wynosi `22 266,04 zł`.
+- **Zadłużenie** Hackerspace Trójmiasto dla fundacji CODE:ME na dzień `2026.12.25` wynosi `9 472,77 zł`.
 
 {{< finanse >}}
