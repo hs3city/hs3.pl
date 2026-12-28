@@ -1,7 +1,7 @@
 baseURL = "https://hs3.pl/"
 languageCode = 'pl-pl'
 paginate = 9
-theme = "coHub"
+theme = "cohub-hs3"
 title = 'Hackerspace Trójmiasto'
 DefaultContentLanguage = "pl"
 timeZone = "Europe/Warsaw"       # Note: make sure this is the same as in netlify.toml
