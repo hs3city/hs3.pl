@@ -14,7 +14,7 @@ discord_event:
 eventInfo:
   dates:
     extra:
-      2027-01-23 13:00-14:00: null
+      2027-01-23 11:00-14:00: null
 featureImage: https://cdn.discordapp.com/guild-events/1574054028932022373/075dc7baf6bfda27ac359341c76e6f4a.png?size=1024
 
 ---
